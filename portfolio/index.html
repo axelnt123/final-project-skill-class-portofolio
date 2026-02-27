@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Axel Nathaniel Tanujaya — Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ====== HEADER / NAV ====== -->
+    <header class="site-header" id="top">
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#home" class="nav__logo">XELL's</a>
+        <ul class="nav__links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <!-- Dark mode button injected by script.js -->
+        <button
+          class="nav__toggle"
+          aria-label="Toggle mobile menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ====== HERO ====== -->
+      <section class="hero" id="home" aria-label="Hero section">
+        <div class="hero__bg-text" aria-hidden="true">PORTFOLIO</div>
+        <div class="hero__content">
+          <span class="hero__eyebrow">Hello, I'm</span>
+          <h1 class="hero__name">Axel Nathaniel Tanujaya</h1>
+          <p class="hero__tagline">
+            Computer Science student turning complex problems into elegant
+            digital experiences.
+          </p>
+          <div class="hero__cta-group">
+            <a
+              href="#projects"
+              class="btn btn--primary"
+              aria-label="View my projects"
+              >See My Work</a
+            >
+            <a
+              href="#contact"
+              class="btn btn--ghost"
+              aria-label="Get in touch with me"
+              >Get In Touch</a
+            >
+          </div>
+        </div>
+        <div class="hero__scroll-hint" aria-hidden="true">
+          <span>Scroll</span>
+          <div class="hero__scroll-line"></div>
+        </div>
+      </section>
+
+      <!-- ====== ABOUT ====== -->
+      <section class="about" id="about" aria-label="About me">
+        <div class="container">
+          <div class="section-label" aria-hidden="true">01 — About</div>
+          <div class="about__grid">
+            <div class="about__visual">
+              <div class="about__photo-frame">
+                <img
+                  src="assets/photoaxel.jpeg"
+                  alt="Axel Nathaniel Tanujaya — profile photo"
+                  class="about__photo"
+                />
+                <div class="about__photo-accent" aria-hidden="true"></div>
+              </div>
+              <div class="about__stats">
+                <div class="stat">
+                  <span class="stat__number">12+</span>
+                  <span class="stat__label">Projects Built</span>
+                </div>
+                <div class="stat">
+                  <span class="stat__number">3</span>
+                  <span class="stat__label">Years Coding</span>
+                </div>
+                <div class="stat">
+                  <span class="stat__number">5+</span>
+                  <span class="stat__label">Competitions</span>
+                </div>
+              </div>
+            </div>
+            <div class="about__text">
+              <h2 class="about__heading">Bridging Code &amp; Creativity</h2>
+              <p class="about__bio">
+                I'm a second-year Computer Science student with a passion for
+                building software that people actually enjoy using. My academic
+                journey has taken me deep into algorithms, data structures, and
+                systems programming — but what drives me is the human side of
+                technology: the moment a user opens an app and everything just
+                <em>clicks</em>.
+              </p>
+              <p class="about__bio">
+                Outside the classroom, I'm an avid photographer and badminton
+                player. These creative outlets sharpen my eye for detail and my
+                sense of rhythm — skills that translate surprisingly well into
+                UI design and project architecture. I believe the best code, has
+                a structure that feels inevitable.
+              </p>
+              <div class="about__skills">
+                <h3 class="about__skills-heading">Tech Stack</h3>
+                <div class="skills-grid">
+                  <span class="skill-tag">Python</span>
+                  <span class="skill-tag">JavaScript</span>
+                  <span class="skill-tag">React</span>
+                  <span class="skill-tag">Node.js</span>
+                  <span class="skill-tag">SQL</span>
+                  <span class="skill-tag">Git</span>
+                  <span class="skill-tag">HTML &amp; CSS</span>
+                  <span class="skill-tag">Figma</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====== PROJECTS ====== -->
+      <section class="projects" id="projects" aria-label="Projects showcase">
+        <div class="container">
+          <div class="section-label" aria-hidden="true">02 — Projects</div>
+          <h2 class="section-heading">Selected Work</h2>
+          <p class="section-sub">
+            A collection of projects where I tackled real problems with clean,
+            scalable solutions.
+          </p>
+
+          <div class="projects__grid">
+            <!-- Project 1 -->
+            <article class="project-card project-card--featured">
+              <div class="project-card__top">
+                <span class="project-card__number" aria-hidden="true">01</span>
+                <div class="project-card__links">
+                  <a
+                    href="#"
+                    class="project-card__link"
+                    aria-label="View IDPBL live demo"
+                    >Live ↗</a
+                  >
+                  <a
+                    href="https://github.com/axelnt123"
+                    class="project-card__link"
+                    aria-label="IDPBL GitHub repository"
+                    >GitHub ↗</a
+                  >
+                </div>
+              </div>
+              <h3 class="project-card__title">IDPBL</h3>
+              <p class="project-card__desc">
+                IDPBL (Interdisciplinary Project-Based Learning) is a full-stack
+                website about interdisciplinary learning and project-based
+                education. In this project, I make a website about a traditional
+                restaurant that is responsive.
+              </p>
+              <div class="project-card__stack">
+                <span>Python</span><span>HTML</span><span>React</span
+                ><span>CSS</span>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card">
+              <div class="project-card__top">
+                <span class="project-card__number" aria-hidden="true">02</span>
+                <div class="project-card__links">
+                  <a
+                    href="#"
+                    class="project-card__link"
+                    aria-label="View Embun Website live demo"
+                    >Live ↗</a
+                  >
+                  <a
+                    href="https://github.com/axelnt123"
+                    class="project-card__link"
+                    aria-label="Embun Website GitHub repository"
+                    >GitHub ↗</a
+                  >
+                </div>
+              </div>
+              <h3 class="project-card__title">Embun Website</h3>
+              <p class="project-card__desc">
+                An interactive website about a boardgame cafe that is very
+                popular among Binus University students in Malang.
+              </p>
+              <div class="project-card__stack">
+                <span>JavaScript</span><span>Canvas API</span
+                ><span>HTML/CSS</span>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card">
+              <div class="project-card__top">
+                <span class="project-card__number" aria-hidden="true">03</span>
+                <div class="project-card__links">
+                  <a
+                    href="#"
+                    class="project-card__link"
+                    aria-label="View Technology Project live demo"
+                    >Live ↗</a
+                  >
+                  <a
+                    href="https://github.com/axelnt123"
+                    class="project-card__link"
+                    aria-label="Technology Project GitHub repository"
+                    >GitHub ↗</a
+                  >
+                </div>
+              </div>
+              <h3 class="project-card__title">Technology Project Member</h3>
+              <p class="project-card__desc">
+                A real-time collaborative project in a group of 8 people. We
+                made a website with three roles: UI/UX, Front End, and Back End.
+                I was in charge of the Front-end development.
+              </p>
+              <div class="project-card__stack">
+                <span>HTML</span><span>CSS</span><span>Tailwind</span
+                ><span>JS</span>
+              </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article class="project-card">
+              <div class="project-card__top">
+                <span class="project-card__number" aria-hidden="true">04</span>
+                <div class="project-card__links">
+                  <a
+                    href="#"
+                    class="project-card__link"
+                    aria-label="View Pharmacy Website live demo"
+                    >Live ↗</a
+                  >
+                  <a
+                    href="https://github.com/axelnt123"
+                    class="project-card__link"
+                    aria-label="Pharmacy Website GitHub repository"
+                    >GitHub ↗</a
+                  >
+                </div>
+              </div>
+              <h3 class="project-card__title">Pharmacy Website</h3>
+              <p class="project-card__desc">
+                A website about a pharmacy built with JavaScript. It features a
+                map to display the pharmacy location and shows what products are
+                available.
+              </p>
+              <div class="project-card__stack">
+                <span>JavaScript</span><span>REST APIs</span><span>SVG</span
+                ><span>CSS Animations</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====== CONTACT ====== -->
+      <section class="contact" id="contact" aria-label="Contact form">
+        <div class="container">
+          <div class="section-label" aria-hidden="true">03 — Contact</div>
+          <div class="contact__grid">
+            <div class="contact__info">
+              <h2 class="contact__heading">Let's Build Something Together</h2>
+              <p class="contact__desc">
+                Whether you have a project in mind, an internship opportunity,
+                or just want to say hello — my inbox is always open.
+              </p>
+              <div class="contact__details">
+                <a href="mailto:axelnt77@gmail.com" class="contact__detail-link"
+                  >axelnt77@gmail.com</a
+                >
+                <a
+                  href="https://www.linkedin.com/in/axel-tan-a73299329/"
+                  class="contact__detail-link"
+                  target="_blank"
+                  rel="noopener"
+                  >LinkedIn</a
+                >
+                <a
+                  href="https://github.com/axelnt123"
+                  class="contact__detail-link"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+            <form
+              class="contact__form"
+              action="#"
+              method="post"
+              aria-label="Contact form"
+              novalidate
+            >
+              <div class="form-group">
+                <label for="name" class="form-label">Your Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  class="form-input"
+                  placeholder="Jane Smith"
+                  required
+                  aria-required="true"
+                />
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-input"
+                  placeholder="jane@example.com"
+                  required
+                  aria-required="true"
+                />
+              </div>
+              <div class="form-group">
+                <label for="message" class="form-label">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  class="form-textarea"
+                  rows="5"
+                  placeholder="Tell me about your project or opportunity..."
+                  required
+                  aria-required="true"
+                ></textarea>
+              </div>
+              <button
+                type="submit"
+                class="btn btn--primary btn--full"
+                aria-label="Send message"
+              >
+                Send Message →
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="site-footer" aria-label="Site footer">
+      <div class="container footer__inner">
+        <p class="footer__copy">
+          © 2026 Axel Nathaniel Tanujaya. All rights reserved.
+        </p>
+        <div class="footer__socials">
+          <a
+            href="https://github.com/axelnt123"
+            target="_blank"
+            rel="noopener"
+            aria-label="GitHub profile"
+            >GitHub</a
+          >
+          <a
+            href="https://www.linkedin.com/in/axel-tan-a73299329/"
+            target="_blank"
+            rel="noopener"
+            aria-label="LinkedIn profile"
+            >LinkedIn</a
+          >
+          <a href="#top" aria-label="Back to top">↑ Top</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- External script (modular, no inline JS) -->
+    <script src="script.js"></script>
+  </body>
+</html>
